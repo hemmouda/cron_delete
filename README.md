@@ -29,10 +29,10 @@ The countdown for each individual file or folder inside the period folders start
 1. Download [script.py](script.py) and, preferably, place it in its own folder.
 
 2. Run `crontab -e` and add this to run the script, for example, every day at 10 AM:
-```
-0 10 * * * /usr/bin/python3 /path/to/cron_delete/script.py
-```
-Pick a time when you're usually logged in and your PC is awake, otherwise cron skips that run. Alternatively, use `launchd` with `StartCalendarInterval` on macOS, which runs a job missed during sleep once the PC wakes, or `anacron` on Linux, which catches up on missed daily jobs.
+    ```
+    0 10 * * * /usr/bin/python3 /path/to/cron_delete/script.py
+    ```
+    Pick a time when you're usually logged in and your PC is awake, otherwise cron skips that run. Alternatively, use `launchd` with `StartCalendarInterval` on macOS, which runs a job missed during sleep once the PC wakes, or `anacron` on Linux, which catches up on missed daily jobs.
 
 Everything that happens is logged in `app.log`.
 
