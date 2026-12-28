@@ -38,5 +38,7 @@ Pick a time when you're usually logged in and your PC is awake, otherwise cron s
 
 Everything that happens is logged in `app.log`.
 
+> **Note:** it should run cross-platform, Windows included <!-- ew -->, but it has only been tested on macOS. On Windows, crontab obviously won't work, so use whatever is available to you.
+
 ## Requirements:
 - `python 3.10` or newer, with `tkinter`
