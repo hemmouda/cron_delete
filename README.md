@@ -24,7 +24,7 @@ The countdown for each individual file or folder inside the period folders start
 
 > **Note:** files in the root folder are ignored. If a period folder's name can't be parsed, it gets renamed to start with a `.`, followed by the reason, and is ignored from then on.
 
-## How-to:
+## Setup:
 
 1. Download [script.py](script.py) and, preferably, place it in its own folder.
 
@@ -33,8 +33,6 @@ The countdown for each individual file or folder inside the period folders start
 0 10 * * * /usr/bin/python3 /path/to/cron_delete/script.py
 ```
 Pick a time when you're usually logged in and your PC is awake, otherwise cron skips that run. Alternatively, use `launchd` with `StartCalendarInterval` on macOS, which runs a job missed during sleep once the PC wakes, or `anacron` on Linux, which catches up on missed daily jobs.
-
-3. Create your period folders and drop stuff in them.
 
 Everything that happens is logged in `app.log`.
 
